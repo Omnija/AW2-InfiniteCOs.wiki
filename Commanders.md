@@ -3,6 +3,9 @@
 to-do
 
 # Graphics
+## Portraits
+## Profiles
+## Names
 to-do
 
 # Text
