@@ -1,4 +1,5 @@
-# Documentation for Advance Wars 2 - Infinity CO's Hacking
+# Welcome
+## Documentation for Advance Wars 2 - Infinity CO's Hacking
 
 This will be an assortment of data collectively gathered together.
 
