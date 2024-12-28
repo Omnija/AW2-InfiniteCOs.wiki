@@ -11,6 +11,7 @@ to-do
 ## Portraits
 ## Profiles
 ## Names
+### Palettes
 to-do
 
 # Text
