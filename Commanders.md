@@ -9,9 +9,9 @@ to-do
 
 # Graphics
 ## Portraits
+### Palettes
 ## Profiles
 ## Names
-### Palettes
 to-do
 
 # Text
